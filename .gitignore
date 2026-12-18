@@ -1,0 +1,6 @@
+# VS Codeの設定
+.vscode/
+
+# コンパイル済みの実行ファイル
+/grade-manager
+*.exe
